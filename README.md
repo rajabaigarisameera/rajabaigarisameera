@@ -60,9 +60,7 @@ An AI-powered application that analyzes resumes against job descriptions to help
 
 <div align="center">
 
-<img width="390" src="https://github-readme-stats.vercel.app/api?username=rajabaigarisameera&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajabaigarisameera&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <img width="390" src="https://streak-stats.demolab.com?user=rajabaigarisameera&theme=tokyonight&hide_border=true"/>
 
